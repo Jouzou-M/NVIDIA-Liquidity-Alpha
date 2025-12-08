@@ -33,6 +33,8 @@ This project implements an institutional-grade factor model to predict **Liquidi
     python model.py
     ```
 
+![Signal Chart](https://github.com/Jouzou-M/NVIDIA-Liquidity-Alpha/blob/main/outputs/Figure%201,%202,%20&%203.png?raw=true)
+
 ### Factor Loadings (Why it works)
 The model identified that "Retail Speculation" keywords (e.g., *Buy NVDA*, *Jensen Huang*) are significantly stronger predictors of liquidity than "Enterprise" keywords (e.g., *H100*), validating the behavioral finance hypothesis of retail-driven volume.
 
